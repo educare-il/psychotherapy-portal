@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>פורטל משתתפים | התוכנית לפסיכותרפיה מבוססת מיינדפולנס</title>
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #005450; --teal: #389483; --paper: #fbfaf6; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Assistant", Arial, sans-serif; }
+  .site-head { display: flex; align-items: center; gap: 14px; max-width: 1180px; margin: 0 auto; padding: 14px 20px; }
+  .site-head img { height: 56px; width: auto; }
+  .site-head .t { font-family: "Secular One", "Assistant", Arial, sans-serif; font-size: 20px; line-height: 1.2; }
+  .site-head .t span { display: block; }
+  .site-head .top { margin-inline-start: auto; }
+  @media (max-width: 720px) { .site-head { flex-wrap: wrap; } .site-head .top { flex: 1 0 100%; } }
+  main { max-width: 1180px; margin: 0 auto; padding: 0 12px 40px; }
+  .site-foot { border-top: 1px solid #dbe5e1; max-width: 1180px; margin: 0 auto; padding: 16px 20px 28px; font-size: 14px; display: flex; gap: 18px; flex-wrap: wrap; }
+  .site-foot a { color: var(--ink); }
+  .skip { position: absolute; inset-inline-start: 12px; top: -60px; background: #005450; color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 1000; font-size: 16px; }
+  .skip:focus { top: 10px; outline: 3px solid #fece4f; }
+  /* תצוגה כהה: לפי הבחירה בפורטל (נשמרת במכשיר), או לפי המכשיר */
+  html[data-ml-theme="dark"] { --ink: #eceeee; --paper: #0b0c0d; color-scheme: dark; }
+  html[data-ml-theme="dark"] .site-head img { background: rgba(255,255,255,.85); border-radius: 12px; padding: 4px; }
+  html[data-ml-theme="dark"] .site-foot { border-top-color: #2c3033; }
+</style>
+<script>try{var v=JSON.parse(localStorage.getItem('mblms_theme')||'null'),d=v==='dark'||(v!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-ml-theme',d?'dark':'light')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#mblms">דילוג לתוכן הראשי</a>
+<header class="site-head">
+  <img src="logo.png" alt="המרכז לחינוך קשוב ואכפתי">
+  <img src="logo-program.png" alt="המרכז לפסיכותרפיה מבוססת מיינדפולנס">
+  <div class="t"><span>התוכנית לפסיכותרפיה מבוססת מיינדפולנס</span><span>פורטל משתתפים</span></div>
+  <div id="mblms-top" class="top" role="region" aria-label="החשבון והתצוגה"></div>
+</header>
+<main>
+<div id="mblms" tabindex="-1" data-api="https://script.google.com/macros/s/AKfycbzai0laT9WQBpjHuwGvB47g45nh-52D1zY4lgQbillgLKZdJJAC1oZfMILifj26CwY/exec" dir="rtl" lang="he" style="min-height:460px"><div style="padding:70px 16px;text-align:center;font-size:17px;color:#556C51">טוען את האזור האישי…</div></div><script data-no-optimize="1" data-no-defer="1" data-cfasync="false">(function(){var r=document.getElementById("mblms");if(!r||r.getAttribute("data-on"))return;r.setAttribute("data-on","1");var A=r.getAttribute("data-api"),K="mblms_bundle",c=null,m=false;window.MBLMS_API=A;function go(h){if(m)return;m=true;var t=document.createElement("div");t.innerHTML=h;var s=[].slice.call(t.querySelectorAll("script"));s.forEach(function(x){x.parentNode.removeChild(x)});r.innerHTML="";while(t.firstChild)r.appendChild(t.firstChild);s.forEach(function(x){var n=document.createElement("script");n.text=x.text;r.appendChild(n)})}try{c=JSON.parse(localStorage.getItem(K)||"null")}catch(e){}if(c&&c.html)go(c.html);function fx(n){var o={method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action:"bundle",have:(c&&c.version)||""}),cache:"no-store"};if(window.AbortController){var ac=new AbortController();o.signal=ac.signal;setTimeout(function(){ac.abort()},n?15000:9000)}return fetch(A+(A.indexOf("?")>=0?"&":"?")+"a=bundle&t="+Date.now(),o).then(function(x){return x.json()}).then(function(j){if(!(j&&j.ok))throw 0;return j}).catch(function(e){if(n<2)return fx(n+1);throw e})}fx(0).then(function(j){if(j&&j.ok&&j.html){var st=m&&c&&c.version&&j.version&&c.version!==j.version;try{localStorage.setItem(K,JSON.stringify({version:j.version,html:j.html}))}catch(e){}if(st){try{if(sessionStorage.getItem("mblms_rl")!==String(j.version)){sessionStorage.setItem("mblms_rl",String(j.version));location.reload();return}}catch(e){}}go(j.html)}else if(!m){if(c&&c.html)go(c.html);else throw 0}}).catch(function(){if(!m)r.innerHTML='<div style="padding:70px 16px;text-align:center;font-size:17px">לא הצלחנו לטעון את האזור האישי. בדקו את החיבור לאינטרנט ונסו לרענן.</div>'});})();</script>
+</main>
+<footer class="site-foot">
+  <a href="privacy.html">הודעת פרטיות</a>
+  <a href="accessibility.html">הצהרת נגישות</a>
+  <a href="https://www.educare.co.il/_files/ugd/2a4e52_1a6e9ee5eeef487da00b88c652f506a1.pdf?index=true" target="_blank" rel="noopener">תקנון התוכנית (PDF)</a>
+  <a href="mailto:psy@educare.co.il">יצירת קשר עם רכזת התוכנית</a>
+</footer>
+</body>
+</html>
